@@ -2,6 +2,8 @@
 
 ForgeKit is an early-stage exploration of an AI-native application toolkit for source-owned enterprise frontends.
 
+[简体中文](README.zh-CN.md)
+
 It is not trying to be another component library, admin framework, or JSON-driven low-code runtime. The goal is to help teams generate, own, evolve, and govern real application source code from business models, APIs, design systems, and product intent.
 
 ## Why
@@ -62,4 +64,3 @@ This repository is currently in the product-definition stage. The first mileston
 - [Product Plan](docs/product-plan.md)
 - [Architecture Notes](docs/architecture.md)
 - [Roadmap](docs/roadmap.md)
-
